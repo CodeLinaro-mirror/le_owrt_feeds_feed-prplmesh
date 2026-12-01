@@ -15,6 +15,7 @@
 {% elif (Radio.OperatingFrequency == "5GHz") : %}
             object '{{Radio.Alias}}' {
                 parameter 'RegulatoryDomain' = "US";
+                parameter SkipCacOnBackhaulChannel = 1;
                 object ChannelMgt {
                     parameter AcsBootChannel = 36;
                 }
