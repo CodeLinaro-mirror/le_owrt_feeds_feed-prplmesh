@@ -4,10 +4,10 @@ PKG_NAME:=prplmesh
 PKG_RELEASE:=1
 
 PKG_SOURCE_PROTO:=git
-PKG_SOURCE_VERSION:=83eb003e52346bce8b812275184daa83a01a3804
+PKG_SOURCE_VERSION:=02fb19b6e2baff32b5ed6bd670f7dfda04d6ab46
 PKG_SOURCE_URL:=https://gitlab.com/prpl-foundation/prplmesh/prplMesh.git
 PKG_MIRROR_HASH:=skip
-PKG_SOURCE_DATE:=2026-11-25
+PKG_SOURCE_DATE:=2026-12-08
 PKG_MAINTAINER:=Cihangir Odabas <cihangir.odabas@prplfoundation.org>
 PKG_LICENSE:=BSD-2-Clause-Patent
 PKG_LICENSE_FILES:=LICENSE
