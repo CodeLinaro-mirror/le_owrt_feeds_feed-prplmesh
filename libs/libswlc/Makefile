@@ -6,10 +6,12 @@ PKG_NAME:=libswlc
 PKG_VERSION:=v5.35.0
 SHORT_DESCRIPTION:=Shared Wifi Library
 
-PKG_SOURCE:=libswlc-v5.35.0.tar.gz
-PKG_SOURCE_URL:=https://gitlab.com/prpl-foundation/prplmesh/pwhm/libraries/libswlc/-/archive/v5.35.0
-PKG_HASH:=a9773094f0ade235c11ce576186290cbece546e3ea707c6c7ef506025f377b1e
-PKG_BUILD_DIR:=$(BUILD_DIR)/libswlc-v5.35.0
+PKG_SOURCE:=libswlc-feature-DPP-a056106a.tar.gz
+PKG_SOURCE_URL:=https://gitlab.com/prpl-foundation/prplmesh/pwhm/libraries/libswlc.git
+PKG_SOURCE_VERSION:=a056106af0ed99e1d1a57680ec4d865b123049c5
+PKG_SOURCE_PROTO:=git
+PKG_MIRROR_HASH:=skip
+PKG_BUILD_DIR:=$(BUILD_DIR)/$(PKG_NAME)-$(PKG_VERSION)
 PKG_MAINTAINER:=Soft At Home <support.opensource@softathome.com>
 PKG_LICENSE:=BSD-2-Clause-Patent
 PKG_LICENSE_FILES:=LICENSE

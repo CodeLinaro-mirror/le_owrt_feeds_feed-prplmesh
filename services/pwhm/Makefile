@@ -6,9 +6,9 @@ PKG_NAME:=pwhm
 PKG_VERSION:=v8.0.0
 SHORT_DESCRIPTION:=prplMesh WHM
 
-PKG_SOURCE:=pwhm-feature-DPP-0a57259e.tar.gz
+PKG_SOURCE:=pwhm-feature-DPP-c20ee2ef.tar.gz
 PKG_SOURCE_URL:=https://gitlab.com/prpl-foundation/prplmesh/pwhm/plugins/pwhm.git
-PKG_SOURCE_VERSION:=0a57259ed93a9849545b8638918841770a89b16f
+PKG_SOURCE_VERSION:=c20ee2efed05e42c97fef57fb522debed70b199b
 PKG_SOURCE_PROTO:=git
 PKG_MIRROR_HASH:=skip
 PKG_BUILD_DIR:=$(BUILD_DIR)/$(PKG_NAME)-$(PKG_VERSION)
