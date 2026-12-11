@@ -1,12 +1,12 @@
 include $(TOPDIR)/rules.mk
 
 PKG_NAME:=prplmesh-dm-mapper
-PKG_VERSION:=v0.6.0
+PKG_VERSION:=v0.7.0
 PKG_RELEASE:=1
 
 PKG_SOURCE:=prplmesh-dm-mapper-$(PKG_VERSION).tar.gz
 PKG_SOURCE_URL:=https://gitlab.com/prpl-foundation/prplmesh/prplmesh-dm-mapper/-/archive/$(PKG_VERSION)
-PKG_HASH:=ee69055a7b2c40f342531bc06cef711cd6b89a689037ca0a2cdf2b195b4e065d
+PKG_HASH:=5670aeb61cac30e1e4d125a53ae03533db1f93d61d1f4be9600acb5898dbdaa1
 PKG_BUILD_DIR:=$(BUILD_DIR)/prplmesh-dm-mapper-$(PKG_VERSION)
 
 include $(INCLUDE_DIR)/package.mk
