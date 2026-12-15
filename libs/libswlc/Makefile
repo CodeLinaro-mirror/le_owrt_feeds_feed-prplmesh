@@ -3,13 +3,13 @@
 include $(TOPDIR)/rules.mk
 
 PKG_NAME:=libswlc
-PKG_VERSION:=v5.35.1
+PKG_VERSION:=v5.35.2
 SHORT_DESCRIPTION:=Shared Wifi Library
 
-PKG_SOURCE:=libswlc-v5.35.1.tar.gz
-PKG_SOURCE_URL:=https://gitlab.com/prpl-foundation/prplmesh/pwhm/libraries/libswlc/-/archive/v5.35.1
-PKG_HASH:=203b0b4eff87f1c88dd47aad92cd40099ec6d116073e455e352def2c9f3680b5
-PKG_BUILD_DIR:=$(BUILD_DIR)/libswlc-v5.35.1
+PKG_SOURCE:=libswlc-v5.35.2.tar.gz
+PKG_SOURCE_URL:=https://gitlab.com/prpl-foundation/prplmesh/pwhm/libraries/libswlc/-/archive/v5.35.2
+PKG_HASH:=414c42d747ebc1c52e01d1e4d682546ccd118ea0fa596db208b5a959c3422159
+PKG_BUILD_DIR:=$(BUILD_DIR)/libswlc-v5.35.2
 PKG_MAINTAINER:=Soft At Home <support.opensource@softathome.com>
 PKG_LICENSE:=BSD-2-Clause-Patent
 PKG_LICENSE_FILES:=LICENSE
