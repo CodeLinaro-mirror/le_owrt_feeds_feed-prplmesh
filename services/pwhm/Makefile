@@ -3,13 +3,13 @@
 include $(TOPDIR)/rules.mk
 
 PKG_NAME:=pwhm
-PKG_VERSION:=v8.1.4
+PKG_VERSION:=v8.1.5
 SHORT_DESCRIPTION:=prplMesh WHM
 
-PKG_SOURCE:=pwhm-v8.1.4.tar.gz
-PKG_SOURCE_URL:=https://gitlab.com/prpl-foundation/prplmesh/pwhm/plugins/pwhm/-/archive/v8.1.4
-PKG_HASH:=0b0499c517684195ba9190f500610a1cbb2ab85aa8ba4bbecf72264b4fcde1a0
-PKG_BUILD_DIR:=$(BUILD_DIR)/pwhm-v8.1.4
+PKG_SOURCE:=pwhm-v8.1.5.tar.gz
+PKG_SOURCE_URL:=https://gitlab.com/prpl-foundation/prplmesh/pwhm/plugins/pwhm/-/archive/v8.1.5
+PKG_HASH:=cc91f44f382c808576c6fe319ec653ce20a9fb99c0474d2376874a004d667e5d
+PKG_BUILD_DIR:=$(BUILD_DIR)/pwhm-v8.1.5
 PKG_MAINTAINER:=Soft At Home <support.opensource@softathome.com>
 PKG_LICENSE:=BSD-2-Clause-Patent
 PKG_LICENSE_FILES:=LICENSE
